@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "tabs": [
+    {
+      "id": "main",
+      "name": "main",
+      "type": "main"
+    }
+  ],
+  "selectedTabId": "main",
+  "docsByTab": {
+    "main": {
+      "nodes": {
+        "start": {
+          "id": "start",
+          "type": "Oval",
+          "text": "start",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign1",
+          "selected": false,
+          "running": false
+        },
+        "assign1": {
+          "id": "assign1",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "carril:=2",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1794970377773",
+          "selected": false,
+          "running": false
+        },
+        "end": {
+          "id": "end",
+          "type": "Oval",
+          "text": "end",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "assign_1794970377773": {
+          "id": "assign_1794970377773",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "total_carriles:=4",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1794970380327",
+          "selected": false,
+          "running": false
+        },
+        "assign_1794970380327": {
+          "id": "assign_1794970380327",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "nuevo_carril:=0",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1794970382363",
+          "selected": false,
+          "running": false
+        },
+        "assign_1794970382363": {
+          "id": "assign_1794970382363",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "valida:=0",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "loop_1794970434131",
+          "selected": false,
+          "running": false
+        },
+        "loop_1794970434131": {
+          "id": "loop_1794970434131",
+          "type": "Diamond",
+          "kind": "Loop",
+          "text": "valida = 1",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "end",
+          "beforeId": "input_1794970465857",
+          "afterId": null,
+          "selected": false,
+          "running": false
+        },
+        "input_1794970465857": {
+          "id": "input_1794970465857",
+          "type": "Parallelogram",
+          "ioKind": "Input",
+          "text": "tecla",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "select_1794970512570",
+          "selected": false,
+          "prompt": "Ingrese su movimiento (A = izquierda, D = derecha):",
+          "running": false
+        },
+        "select_1794970512570": {
+          "id": "select_1794970512570",
+          "type": "Diamond",
+          "kind": "Selection",
+          "text": "tecla = \"A\" or tecla = \"D\"",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "select_1794970557853",
+          "yesId": null,
+          "noId": "output_1794970526002",
+          "selected": false,
+          "running": false
+        },
+        "output_1794970526002": {
+          "id": "output_1794970526002",
+          "type": "Parallelogram",
+          "ioKind": "Output",
+          "text": "\"Error: tecla no válida. Use A o D.\"\n",
+          "newLine": true,
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "select_1794970557853": {
+          "id": "select_1794970557853",
+          "type": "Diamond",
+          "kind": "Selection",
+          "text": "tecla = \"A\"",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "select_1794970654967",
+          "yesId": "assignment_1794970585822",
+          "noId": "assignment_1794970588609",
+          "selected": false,
+          "running": false
+        },
+        "assignment_1794970585822": {
+          "id": "assignment_1794970585822",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "nuevo_carril:=carril - 1",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "assignment_1794970588609": {
+          "id": "assignment_1794970588609",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "nuevo_carril:=carril + 1",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "select_1794970654967": {
+          "id": "select_1794970654967",
+          "type": "Diamond",
+          "kind": "Selection",
+          "text": "nuevo_carril >= 1 and nuevo_carril <= total_carriles",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "yesId": "assignment_1794970668381",
+          "noId": "output_1794970763273",
+          "selected": false,
+          "running": false
+        },
+        "assignment_1794970668381": {
+          "id": "assignment_1794970668381",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "carril:=nuevo_carril",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "assign_1794970709903",
+          "selected": false,
+          "running": false
+        },
+        "assign_1794970709903": {
+          "id": "assign_1794970709903",
+          "type": "Rectangle",
+          "kind": "Assignment",
+          "text": "valida:=1",
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": "output_1794970749101",
+          "selected": false,
+          "running": false
+        },
+        "output_1794970749101": {
+          "id": "output_1794970749101",
+          "type": "Parallelogram",
+          "ioKind": "Output",
+          "text": "\"Movimiento aceptado.\"",
+          "newLine": true,
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        },
+        "output_1794970763273": {
+          "id": "output_1794970763273",
+          "type": "Parallelogram",
+          "ioKind": "Output",
+          "text": "\"Error: movimiento fuera de los límites de la pista.\"",
+          "newLine": true,
+          "H": 60,
+          "W": 90,
+          "X": 0,
+          "Y": 0,
+          "FP": {
+            "left": 0,
+            "right": 0,
+            "height": 0
+          },
+          "successorId": null,
+          "selected": false,
+          "running": false
+        }
+      },
+      "startId": "start",
+      "endId": "end"
+    }
+  }
+}

@@ -8,9 +8,7 @@ La lógica NO se repite aquí.
 import json
 import os
 import socket
-import sys
 
-sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 import game_logic
 
 HOST = os.environ.get("NEON_HOST", "0.0.0.0")
@@ -49,6 +47,9 @@ def main():
             try:
                 datos, cliente = socket_udp.recvfrom(4096)
                 mensaje = json.loads(datos.decode("utf-8"))
+                if not isinstance(mensaje, dict):
+                    enviar(socket_udp, cliente, {"tipo": "error", "mensaje": "Mensaje no válido.", "estado": estado})
+                    continue
                 jugada_dos = mensaje.get("jugada", "")
                 valida, aviso = game_logic.validar_jugada(estado, 1, jugada_dos)
                 if valida:

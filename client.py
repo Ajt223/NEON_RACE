@@ -7,9 +7,7 @@ la partida que le devuelve el servidor. Usa game_logic.py para validar.
 import json
 import os
 import socket
-import sys
 
-sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 import game_logic
 
 HOST = os.environ.get("NEON_HOST", "127.0.0.1")
